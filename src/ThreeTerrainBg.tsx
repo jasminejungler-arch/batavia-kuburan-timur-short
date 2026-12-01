@@ -1268,9 +1268,9 @@ function getEngine(): Engine | null {
     const domeMat = new THREE.MeshToonMaterial({ color: "#687c74", gradientMap: toonRamp });
     const palaceWinMat = new THREE.MeshBasicMaterial({ color: "#ffe99e" });
 
-    // Elevated green terrace plinth
-    const lawn = new THREE.Mesh(new THREE.BoxGeometry(40, 2.0, 26), new THREE.MeshToonMaterial({ color: "#3d7a36", gradientMap: toonRamp }));
-    lawn.position.set(0, 0.6, -12);
+    // Elevated continuous green meadow lawn stretching seamlessly from Weltevreden palace down to foreground ground
+    const lawn = new THREE.Mesh(new THREE.BoxGeometry(68, 4.2, 58), new THREE.MeshToonMaterial({ color: "#3d7a36", gradientMap: toonRamp }));
+    lawn.position.set(0, -0.45, -2.0);
     palaceGroup.add(lawn);
     // Main neoclassical palace wing
     const palBody = new THREE.Mesh(new THREE.BoxGeometry(15.2, 4.2, 5.4), plasterMat);
