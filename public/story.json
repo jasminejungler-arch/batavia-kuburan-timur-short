@@ -1,0 +1,967 @@
+{
+  "title": "Batavia, \"Kuburan Timur\"",
+  "fps": 30,
+  "durationSec": 86.83,
+  "voice": "voice.mp3",
+  "voiceGain": 1.0,
+  "masterAudio": "master_audio.wav",
+  "basemap": "world_1600.geojson",
+  "showCaptions": true,
+  "cast": {
+    "coen": {
+      "name": "Jan Pieterszoon Coen",
+      "costume": {
+        "skin": "#F2C8A6",
+        "coat": "#1A1E28",
+        "vest": "#2B303E",
+        "sash": "#D45A1A",
+        "hat": "tophat",
+        "hatColor": "#14161D",
+        "beard": "goatee",
+        "beardColor": "#462A18",
+        "collar": "ruff",
+        "cape": "#2A1618"
+      }
+    },
+    "architect_nl": {
+      "name": "Arsitek & Pejabat VOC",
+      "costume": {
+        "skin": "#F4CEAC",
+        "coat": "#243E63",
+        "vest": "#D8B356",
+        "belt": "#2B1E14",
+        "hat": "tricorne",
+        "hatColor": "#1C1E26",
+        "beard": "moustache",
+        "beardColor": "#5E3E22",
+        "collar": "cravat"
+      }
+    },
+    "sailor_voc": {
+      "name": "Pelaut & Pendatang Eropa",
+      "costume": {
+        "skin": "#F4CEAC",
+        "coat": "#4C5E4A",
+        "vest": "#E5DAC0",
+        "sash": "#B84A24",
+        "hat": "cap",
+        "hatColor": "#2A3648",
+        "beard": "goatee",
+        "beardColor": "#6A4424"
+      }
+    },
+    "doctor_nl": {
+      "name": "Tabib Kolonial Batavia",
+      "costume": {
+        "skin": "#F2C8A6",
+        "coat": "#5C1E24",
+        "vest": "#2B2524",
+        "hat": "wig",
+        "hair": "wig",
+        "hairColor": "#F2EFE8",
+        "collar": "cravat"
+      }
+    },
+    "planter_sugar": {
+      "name": "Pemilik Pabrik Gula",
+      "costume": {
+        "skin": "#F2C8A6",
+        "coat": "#785C3A",
+        "vest": "#C8B88C",
+        "belt": "#2B1E14",
+        "hat": "pith",
+        "beard": "moustache",
+        "beardColor": "#5C3A1E"
+      }
+    },
+    "warga_jkt": {
+      "name": "Warga Jakarta Modern",
+      "costume": {
+        "skin": "#CFA072",
+        "coat": "#23527A",
+        "vest": "#F4F1EA",
+        "hat": "none",
+        "hair": "short",
+        "hairColor": "#1C1A1A",
+        "beard": "none"
+      }
+    }
+  },
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 4.91,
+      "mode": "scene",
+      "env": "batavia_canal",
+      "dateBadge": "BATAVIA · KUBURAN TIMUR",
+      "ambience": "ocean",
+      "props": [
+        {
+          "icon": "skull",
+          "x": 0.74,
+          "y": 0.6,
+          "size": 0.9,
+          "t": 2.0
+        }
+      ],
+      "characters": [
+        {
+          "id": "sailor_voc",
+          "x": 0.3,
+          "y": 0.72,
+          "pose": "shock",
+          "expr": "worried",
+          "face": "right",
+          "hold": "flag",
+          "holdFlag": "voc",
+          "bubble": {
+            "text": "KUBURAN EROPA!",
+            "t": 2.1,
+            "style": "speech",
+            "dur": 2.8
+          }
+        }
+      ],
+      "callout": {
+        "text": "RATU DARI TIMUR?",
+        "x": 0.5,
+        "y": 0.27,
+        "dy": 0,
+        "t": 0.3
+      },
+      "note": "Ratu dari Timur vs Kuburan Orang Eropa"
+    },
+    {
+      "start": 4.91,
+      "end": 10.33,
+      "mode": "map",
+      "camera": {
+        "center": [
+          109.2,
+          -6.5
+        ],
+        "zoom": 5.6,
+        "drift": 0.04
+      },
+      "dateBadge": "BATAVIA · CIKAL BAKAL JAKARTA",
+      "ambience": "wind",
+      "pins": [
+        {
+          "at": [
+            106.82,
+            -6.18
+          ],
+          "icon": "castle",
+          "label": "Batavia (Jakarta)",
+          "labelSide": "top",
+          "size": 1.0
+        }
+      ],
+      "characters": [
+        {
+          "id": "architect_nl",
+          "at": [
+            117.6,
+            -10.5
+          ],
+          "pose": "think",
+          "expr": "worried",
+          "face": "left",
+          "hold": "map"
+        }
+      ],
+      "callout": {
+        "text": "KEPUTUSAN SALAH SEJAK AWAL",
+        "at": [
+          106.82,
+          -6.18
+        ],
+        "dy": 240,
+        "t": 1.5
+      },
+      "note": "Batavia, cikal bakal Jakarta"
+    },
+    {
+      "start": 10.33,
+      "end": 18.81,
+      "mode": "scene",
+      "env": "jayakarta_fire",
+      "dateBadge": "1619 · JAYAKARTA DIBAKAR",
+      "year": "1619",
+      "ambience": "battle",
+      "props": [
+        {
+          "icon": "fire",
+          "x": 0.72,
+          "y": 0.64,
+          "size": 1.12,
+          "t": 0.5
+        }
+      ],
+      "characters": [
+        {
+          "id": "coen",
+          "x": 0.3,
+          "y": 0.72,
+          "pose": "point",
+          "expr": "angry",
+          "face": "right",
+          "hold": "torch",
+          "bubble": {
+            "text": "BANGUN BATAVIA!",
+            "t": 1.8,
+            "style": "speech",
+            "dur": 3.2
+          }
+        }
+      ],
+      "note": "1619 J.P. Coen membakar Jayakarta"
+    },
+    {
+      "start": 18.81,
+      "end": 24.02,
+      "mode": "map",
+      "camera": {
+        "center": [
+          56.0,
+          24.0
+        ],
+        "zoom": 1.28,
+        "drift": 0.02
+      },
+      "clearHighlights": true,
+      "dateBadge": "MASALAH 2 · MENYALIN AMSTERDAM",
+      "ambience": "wind",
+      "highlights": [
+        {
+          "match": [
+            "Dutch Republic"
+          ],
+          "fill": "#D45A1A",
+          "label": "AMSTERDAM",
+          "labelAt": [
+            6.0,
+            60.0
+          ],
+          "labelSize": 32,
+          "flag": "nl1667"
+        }
+      ],
+      "pins": [
+        {
+          "at": [
+            106.82,
+            -6.18
+          ],
+          "icon": "city",
+          "label": "Batavia",
+          "labelSide": "bottom",
+          "size": 0.9
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            4.9,
+            52.37
+          ],
+          "to": [
+            106.82,
+            -6.18
+          ],
+          "via": [
+            58.0,
+            34.0
+          ],
+          "kind": "trade",
+          "color": "#5CC4F0",
+          "t0": 0.35,
+          "t1": 3.4
+        }
+      ],
+      "callout": {
+        "text": "CETAK BIRU AMSTERDAM",
+        "x": 0.5,
+        "y": 0.25,
+        "dy": 0,
+        "t": 0.9
+      },
+      "note": "Menyalin kota kanal Amsterdam ke rawa"
+    },
+    {
+      "start": 24.02,
+      "end": 26.96,
+      "mode": "scene",
+      "env": "amsterdam_canal",
+      "dateBadge": "AMSTERDAM · IKLIM DINGIN",
+      "ambience": "ocean",
+      "props": [
+        {
+          "icon": "check",
+          "x": 0.73,
+          "y": 0.6,
+          "size": 0.8,
+          "t": 0.6
+        }
+      ],
+      "characters": [
+        {
+          "id": "architect_nl",
+          "x": 0.3,
+          "y": 0.72,
+          "pose": "cheer",
+          "expr": "smile",
+          "face": "right",
+          "hold": "map",
+          "bubble": {
+            "text": "AIR SEGAR!",
+            "t": 0.4,
+            "style": "speech",
+            "dur": 2.4
+          }
+        }
+      ],
+      "note": "Di Belanda dingin, kanal mengalir segar"
+    },
+    {
+      "start": 26.96,
+      "end": 31.41,
+      "mode": "scene",
+      "env": "batavia_canal",
+      "dateBadge": "BATAVIA · KANAL MENGGENANG",
+      "ambience": "jungle",
+      "props": [
+        {
+          "icon": "mosquito",
+          "x": 0.72,
+          "y": 0.54,
+          "size": 1.15,
+          "t": 1.2
+        }
+      ],
+      "characters": [
+        {
+          "id": "architect_nl",
+          "x": 0.29,
+          "y": 0.72,
+          "pose": "shock",
+          "expr": "shock",
+          "face": "right",
+          "hold": "map",
+          "bubble": {
+            "text": "SARANG NYAMUK!",
+            "t": 1.6,
+            "style": "speech",
+            "dur": 2.6
+          }
+        }
+      ],
+      "note": "Di tropis kanal menggenang & jadi sarang nyamuk"
+    },
+    {
+      "start": 31.41,
+      "end": 35.06,
+      "mode": "scene",
+      "env": "ciliwung_sugar",
+      "dateBadge": "MASALAH 3 · PABRIK GULA",
+      "ambience": "jungle",
+      "props": [
+        {
+          "icon": "sugar",
+          "x": 0.72,
+          "y": 0.65,
+          "size": 1.0,
+          "t": 0.5
+        }
+      ],
+      "characters": [
+        {
+          "id": "planter_sugar",
+          "x": 0.3,
+          "y": 0.72,
+          "pose": "hold",
+          "expr": "grin",
+          "face": "right",
+          "hold": "moneybag",
+          "bubble": {
+            "text": "PABRIK GULA!",
+            "t": 0.4,
+            "style": "badge",
+            "dur": 2.6
+          }
+        }
+      ],
+      "note": "Pabrik gula bermunculan di sekitar kota"
+    },
+    {
+      "start": 35.06,
+      "end": 39.09,
+      "mode": "scene",
+      "env": "ciliwung_sugar",
+      "dateBadge": "MUARA CILIWUNG TERSUMBAT",
+      "ambience": "jungle",
+      "props": [
+        {
+          "icon": "stump",
+          "x": 0.73,
+          "y": 0.66,
+          "size": 0.96,
+          "t": 0.35
+        }
+      ],
+      "characters": [
+        {
+          "id": "planter_sugar",
+          "x": 0.3,
+          "y": 0.72,
+          "pose": "fight",
+          "expr": "smug",
+          "face": "right",
+          "hold": "axe"
+        }
+      ],
+      "callout": {
+        "text": "LUMPUR SUMBAT CILIWUNG",
+        "x": 0.5,
+        "y": 0.27,
+        "dy": 0,
+        "t": 1.2
+      },
+      "note": "Hutan ditebang, lumpur sumbat muara Ciliwung"
+    },
+    {
+      "start": 39.09,
+      "end": 42.91,
+      "mode": "map",
+      "camera": {
+        "center": [
+          107.0,
+          -6.2
+        ],
+        "zoom": 9.2,
+        "drift": 0.03
+      },
+      "clearHighlights": true,
+      "dateBadge": "RAWA PAYAU & WABAH NYAMUK",
+      "ambience": "jungle",
+      "pins": [
+        {
+          "at": [
+            106.82,
+            -6.18
+          ],
+          "icon": "mosquito",
+          "label": "Muara Ciliwung",
+          "labelSide": "top",
+          "size": 1.05
+        }
+      ],
+      "callout": {
+        "text": "RAWA MELUAS · NYAMUK MELEDAK",
+        "at": [
+          106.82,
+          -6.18
+        ],
+        "dy": 230,
+        "t": 0.8
+      },
+      "note": "Rawa payau makin luas, nyamuk makin banyak"
+    },
+    {
+      "start": 42.91,
+      "end": 49.42,
+      "mode": "scene",
+      "env": "batavia_plague",
+      "dateBadge": "MASALAH 4 · WABAH MALARIA",
+      "ambience": "storm",
+      "props": [
+        {
+          "icon": "plague",
+          "x": 0.52,
+          "y": 0.54,
+          "size": 0.92,
+          "t": 0.4
+        },
+        {
+          "icon": "memorial",
+          "x": 0.78,
+          "y": 0.66,
+          "size": 1.0,
+          "t": 1.8
+        }
+      ],
+      "characters": [
+        {
+          "id": "sailor_voc",
+          "x": 0.28,
+          "y": 0.72,
+          "pose": "sad",
+          "expr": "dead",
+          "face": "right",
+          "tint": "#d2da80",
+          "fall": 3.0
+        }
+      ],
+      "callout": {
+        "text": "MALARIA · DISENTRI · TIFUS",
+        "x": 0.5,
+        "y": 0.27,
+        "dy": 0,
+        "t": 0.5
+      },
+      "note": "Malaria, disentri, tifus menyebar cepat"
+    },
+    {
+      "start": 49.42,
+      "end": 54.21,
+      "mode": "scene",
+      "env": "batavia_plague",
+      "dateBadge": "TEORI UDARA BUSUK (MIASMA)",
+      "ambience": "storm",
+      "props": [
+        {
+          "icon": "mosquito",
+          "x": 0.74,
+          "y": 0.52,
+          "size": 1.1,
+          "t": 0.45
+        }
+      ],
+      "characters": [
+        {
+          "id": "doctor_nl",
+          "x": 0.3,
+          "y": 0.72,
+          "pose": "point",
+          "expr": "worried",
+          "face": "right",
+          "hold": "scroll",
+          "bubble": {
+            "text": "PASTI UDARA BUSUK!",
+            "t": 1.4,
+            "style": "speech",
+            "dur": 3.0
+          }
+        }
+      ],
+      "note": "Belum tahu nyamuk penyebabnya, salahkan udara busuk"
+    },
+    {
+      "start": 54.21,
+      "end": 58.58,
+      "mode": "scene",
+      "env": "batavia_canal",
+      "dateBadge": "KORBAN KOTA BUATAN SENDIRI",
+      "ambience": "storm",
+      "props": [
+        {
+          "icon": "sword",
+          "x": 0.26,
+          "y": 0.62,
+          "size": 0.85,
+          "t": 0.2
+        },
+        {
+          "icon": "cross",
+          "x": 0.26,
+          "y": 0.6,
+          "size": 0.52,
+          "t": 0.55
+        },
+        {
+          "icon": "memorial",
+          "x": 0.7,
+          "y": 0.66,
+          "size": 1.25,
+          "t": 1.2
+        }
+      ],
+      "callout": {
+        "text": "BUKAN KARENA PERANG",
+        "x": 0.5,
+        "y": 0.27,
+        "dy": 0,
+        "t": 0.5
+      },
+      "note": "Mati bukan di perang, tapi karena kota sendiri"
+    },
+    {
+      "start": 58.58,
+      "end": 60.76,
+      "mode": "scene",
+      "env": "batavia_canal",
+      "dateBadge": "SOLUSI PEJABAT KOLONIAL?",
+      "ambience": "ocean",
+      "props": [
+        {
+          "icon": "question",
+          "x": 0.72,
+          "y": 0.54,
+          "size": 1.0,
+          "t": 0.2
+        }
+      ],
+      "characters": [
+        {
+          "id": "architect_nl",
+          "x": 0.3,
+          "y": 0.72,
+          "pose": "shrug",
+          "expr": "smug",
+          "face": "right",
+          "bubble": {
+            "text": "PINDAH SAJA!",
+            "t": 0.6,
+            "style": "speech",
+            "dur": 2.0
+          }
+        }
+      ],
+      "note": "Solusinya bukan memperbaiki kota"
+    },
+    {
+      "start": 60.76,
+      "end": 66.76,
+      "mode": "map",
+      "camera": {
+        "center": [
+          107.0,
+          -7.2
+        ],
+        "zoom": 8.4,
+        "drift": 0.03
+      },
+      "clearHighlights": true,
+      "dateBadge": "ABAD KE-19 · PINDAH KE SELATAN",
+      "ambience": "wind",
+      "pins": [
+        {
+          "at": [
+            106.81,
+            -5.2
+          ],
+          "icon": "skull",
+          "label": "Batavia Lama (Utara)",
+          "labelSide": "top",
+          "size": 0.85
+        },
+        {
+          "at": [
+            106.86,
+            -9.6
+          ],
+          "icon": "castle",
+          "label": "Weltevreden (Selatan)",
+          "labelSide": "bottom",
+          "size": 0.9
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            106.81,
+            -5.2
+          ],
+          "to": [
+            106.86,
+            -9.6
+          ],
+          "kind": "march",
+          "color": "#FFE14D",
+          "t0": 0.35,
+          "t1": 3.0
+        }
+      ],
+      "note": "Awal abad 19 pindah ke selatan: Weltevreden"
+    },
+    {
+      "start": 66.76,
+      "end": 70.79,
+      "mode": "scene",
+      "env": "weltevreden_hill",
+      "dateBadge": "WELTEVREDEN · DATARAN TINGGI",
+      "ambience": "jungle",
+      "characters": [
+        {
+          "id": "architect_nl",
+          "x": 0.3,
+          "y": 0.72,
+          "moveTo": [
+            0.68,
+            0.72
+          ],
+          "moveStart": 0.3,
+          "moveEnd": 3.0,
+          "pose": "wave",
+          "expr": "smile",
+          "face": "right",
+          "hold": "briefcase"
+        }
+      ],
+      "callout": {
+        "text": "BATAVIA LAMA DITINGGALKAN",
+        "x": 0.5,
+        "y": 0.27,
+        "dy": 0,
+        "t": 0.7
+      },
+      "note": "Batavia megah ditinggalkan, kanal mengendap"
+    },
+    {
+      "start": 70.79,
+      "end": 74.11,
+      "mode": "scene",
+      "env": "jakarta_flood",
+      "dateBadge": "JAKARTA HARI INI · IRONI SEJARAH",
+      "ambience": "storm",
+      "characters": [
+        {
+          "id": "warga_jkt",
+          "x": 0.5,
+          "y": 0.72,
+          "pose": "shock",
+          "expr": "worried",
+          "face": "front",
+          "bubble": {
+            "text": "SEJARAH BERULANG!",
+            "t": 0.8,
+            "style": "badge",
+            "dur": 2.6
+          }
+        }
+      ],
+      "note": "Ironi terakhir: masalah yang sama kembali"
+    },
+    {
+      "start": 74.11,
+      "end": 78.18,
+      "mode": "scene",
+      "env": "jakarta_flood",
+      "dateBadge": "BANJIR · KANAL TERSUMBAT · AMBLES",
+      "ambience": "storm",
+      "props": [
+        {
+          "icon": "flood_arrow",
+          "x": 0.73,
+          "y": 0.62,
+          "size": 1.05,
+          "t": 0.4
+        }
+      ],
+      "characters": [
+        {
+          "id": "warga_jkt",
+          "x": 0.3,
+          "y": 0.72,
+          "pose": "sad",
+          "expr": "worried",
+          "face": "right"
+        }
+      ],
+      "callout": {
+        "text": "BANJIR & TANAH TERUS TURUN",
+        "x": 0.5,
+        "y": 0.27,
+        "dy": 0,
+        "t": 0.6
+      },
+      "note": "Jakarta banjir tahunan & tanah turun"
+    },
+    {
+      "start": 78.18,
+      "end": 82.0,
+      "mode": "map",
+      "camera": {
+        "center": [
+          107.2,
+          -6.3
+        ],
+        "zoom": 8.4,
+        "drift": 0.03
+      },
+      "clearHighlights": true,
+      "dateBadge": "MELAWAN ALAM · 1619 → HARI INI",
+      "ambience": "storm",
+      "pins": [
+        {
+          "at": [
+            106.82,
+            -6.18
+          ],
+          "icon": "monas",
+          "label": "Jakarta",
+          "labelSide": "top",
+          "size": 1.0
+        }
+      ],
+      "callout": {
+        "text": "DIHANTAM ALAM YANG SAMA",
+        "at": [
+          106.82,
+          -6.18
+        ],
+        "dy": 235,
+        "t": 0.7
+      },
+      "note": "Dibangun melawan alam, dihantam alam sama"
+    },
+    {
+      "start": 82.0,
+      "end": 86.83,
+      "mode": "scene",
+      "env": "jakarta_flood",
+      "dateBadge": "PELAJARAN DARI BATAVIA",
+      "ambience": "storm",
+      "characters": [
+        {
+          "id": "warga_jkt",
+          "x": 0.5,
+          "y": 0.72,
+          "pose": "think",
+          "expr": "worried",
+          "face": "front"
+        }
+      ],
+      "callout": {
+        "text": "TULIS DI KOMENTAR!",
+        "x": 0.5,
+        "y": 0.27,
+        "dy": 0,
+        "t": 1.6
+      },
+      "note": "Pelajaran apa yang gagal dipelajari Jakarta?"
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.25,
+      "file": "gong.wav",
+      "gain": 0.62
+    },
+    {
+      "t": 2.21,
+      "file": "bell.wav",
+      "gain": 0.58
+    },
+    {
+      "t": 5.34,
+      "file": "whoosh.wav",
+      "gain": 0.5
+    },
+    {
+      "t": 11.35,
+      "file": "boom.wav",
+      "gain": 0.68
+    },
+    {
+      "t": 14.99,
+      "file": "war_drum.wav",
+      "gain": 0.58
+    },
+    {
+      "t": 19.23,
+      "file": "whoosh.wav",
+      "gain": 0.5
+    },
+    {
+      "t": 20.89,
+      "file": "paper.wav",
+      "gain": 0.52
+    },
+    {
+      "t": 24.37,
+      "file": "chime.wav",
+      "gain": 0.52
+    },
+    {
+      "t": 27.63,
+      "file": "bounce.wav",
+      "gain": 0.52
+    },
+    {
+      "t": 29.41,
+      "file": "pop.wav",
+      "gain": 0.48
+    },
+    {
+      "t": 31.96,
+      "file": "coins.wav",
+      "gain": 0.55
+    },
+    {
+      "t": 35.66,
+      "file": "clash.wav",
+      "gain": 0.55
+    },
+    {
+      "t": 37.56,
+      "file": "boom.wav",
+      "gain": 0.58
+    },
+    {
+      "t": 39.55,
+      "file": "waves.wav",
+      "gain": 0.45
+    },
+    {
+      "t": 43.56,
+      "file": "bell.wav",
+      "gain": 0.62
+    },
+    {
+      "t": 47.14,
+      "file": "gong.wav",
+      "gain": 0.58
+    },
+    {
+      "t": 50.62,
+      "file": "pop.wav",
+      "gain": 0.48
+    },
+    {
+      "t": 54.87,
+      "file": "bell.wav",
+      "gain": 0.55
+    },
+    {
+      "t": 58.91,
+      "file": "pop.wav",
+      "gain": 0.48
+    },
+    {
+      "t": 61.36,
+      "file": "march.wav",
+      "gain": 0.52
+    },
+    {
+      "t": 67.24,
+      "file": "whoosh.wav",
+      "gain": 0.5
+    },
+    {
+      "t": 71.06,
+      "file": "boom.wav",
+      "gain": 0.68
+    },
+    {
+      "t": 74.84,
+      "file": "waves.wav",
+      "gain": 0.48
+    },
+    {
+      "t": 76.35,
+      "file": "bell.wav",
+      "gain": 0.55
+    },
+    {
+      "t": 78.64,
+      "file": "gong.wav",
+      "gain": 0.6
+    },
+    {
+      "t": 84.66,
+      "file": "ding.wav",
+      "gain": 0.5
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "batavia-kuburan-timur-short",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Historical Map Animation (Scene-Adaptive 3D Pro): Batavia, Kuburan Timur",
+  "scripts": {
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/fonts": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "d3-geo": "^3.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547",
+    "three": "^0.174.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "^3.1.0",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.174.0",
+    "@types/topojson-client": "^3.1.4",
+    "typescript": "^5.8.0"
+  }
+}
